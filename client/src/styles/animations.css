@@ -1,0 +1,13 @@
+@keyframes bell-ring {
+  0%, 100% { transform: rotate(0); }
+  15% { transform: rotate(15deg); }
+  30% { transform: rotate(-15deg); }
+  45% { transform: rotate(10deg); }
+  60% { transform: rotate(-10deg); }
+  75% { transform: rotate(5deg); }
+  90% { transform: rotate(-5deg); }
+}
+
+.animate-bell-ring {
+  animation: bell-ring 1s cubic-bezier(0.4, 0.26, 0.2, 0.97) both;
+}
